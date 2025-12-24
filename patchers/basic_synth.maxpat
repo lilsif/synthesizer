@@ -10,9 +10,25 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 34.0, 72.0, 522.0, 527.0 ],
+		"rect" : [ 33.0, 66.0, 1114.0, 533.0 ],
 		"gridsize" : [ 15.0, 15.0 ],
 		"boxes" : [ 			{
+				"box" : 				{
+					"id" : "obj-11",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 322.0, 1.709401726722717, 28.0, 22.0 ],
+					"saved_object_attributes" : 					{
+						"attr_comment" : [ "Bang", "in" ]
+					}
+,
+					"text" : "in 3"
+				}
+
+			}
+, 			{
 				"box" : 				{
 					"fontname" : "Arial",
 					"fontsize" : 13.0,
@@ -21,7 +37,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 297.0, 223.0, 40.0, 23.0 ],
+					"patching_rect" : [ 322.0, 223.0, 40.0, 23.0 ],
 					"text" : "zl.reg"
 				}
 
@@ -33,7 +49,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 517.0, 115.0, 150.0, 172.0 ],
+					"patching_rect" : [ 468.0, 14.0, 150.0, 172.0 ],
 					"text" : "here was an interesting mistake.\ni had scrumbly weird polyphonic melody playing. it was because ADSR controlled not only the new voice, but also all old voices. to fix it i rewired the bang from input 1 to the adsr command. this way it is directional."
 				}
 
@@ -57,7 +73,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 3,
 					"outlettype" : [ "int", "int", "int" ],
-					"patching_rect" : [ 347.0, 400.0, 132.0, 22.0 ],
+					"patching_rect" : [ 377.0, 458.0, 132.0, 22.0 ],
 					"text" : "thispoly~ @automute 1"
 				}
 
@@ -68,7 +84,7 @@
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 736.0, 119.0, 38.0, 22.0 ],
+					"patching_rect" : [ 757.0, 255.5, 38.0, 22.0 ],
 					"text" : "poly~"
 				}
 
@@ -81,7 +97,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "bang" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 145.0, 123.0, 24.0, 24.0 ]
+					"patching_rect" : [ 322.0, 33.0, 24.0, 24.0 ]
 				}
 
 			}
@@ -94,7 +110,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "bang" ],
-					"patching_rect" : [ 698.0, 340.0, 91.0, 23.0 ],
+					"patching_rect" : [ 716.0, 295.0, 91.0, 23.0 ],
 					"text" : "loadbang"
 				}
 
@@ -108,7 +124,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 698.0, 429.0, 97.0, 23.0 ],
+					"patching_rect" : [ 716.0, 384.0, 97.0, 23.0 ],
 					"text" : "mute 1, 0"
 				}
 
@@ -122,7 +138,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 857.0, 300.0, 97.0, 23.0 ],
+					"patching_rect" : [ 875.0, 255.0, 97.0, 23.0 ],
 					"text" : "mute 0, 1"
 				}
 
@@ -136,7 +152,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 3,
 					"outlettype" : [ "int", "int", "int" ],
-					"patching_rect" : [ 857.0, 488.0, 93.0, 23.0 ],
+					"patching_rect" : [ 875.0, 443.0, 93.0, 23.0 ],
 					"text" : "thispoly~"
 				}
 
@@ -150,7 +166,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 872.0, 327.0, 163.0, 126.0 ],
+					"patching_rect" : [ 890.0, 282.0, 163.0, 126.0 ],
 					"text" : "Sending the mute message to the thispoly~ object tells the poly~ object whether or not a \"voice\" is being used. Notice that we use loadbang to initialize it to being \"off.\""
 				}
 
@@ -165,7 +181,7 @@
 					"mode" : 0,
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 689.0, 291.0, 360.0, 226.0 ],
+					"patching_rect" : [ 707.0, 246.0, 360.0, 226.0 ],
 					"proportion" : 0.39
 				}
 
@@ -178,8 +194,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 392.0, 223.0, 52.0, 50.0 ],
-					"text" : "0. 1. 0.25 0.5 0. 500"
+					"patching_rect" : [ 383.0, 223.0, 151.0, 50.0 ],
+					"text" : "1. 0. 0.035897 128.243898 0. 871.756102"
 				}
 
 			}
@@ -203,7 +219,7 @@
 					"maxclass" : "outlet",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 122.0, 417.0, 30.0, 30.0 ]
+					"patching_rect" : [ 57.0, 458.0, 30.0, 30.0 ]
 				}
 
 			}
@@ -215,7 +231,7 @@
 					"maxclass" : "outlet",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 87.0, 417.0, 30.0, 30.0 ]
+					"patching_rect" : [ 22.0, 458.0, 30.0, 30.0 ]
 				}
 
 			}
@@ -225,7 +241,11 @@
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 228.0, 417.0, 42.0, 22.0 ],
+					"patching_rect" : [ 163.0, 458.0, 42.0, 22.0 ],
+					"saved_object_attributes" : 					{
+						"attr_comment" : ""
+					}
+,
 					"text" : "out~ 2"
 				}
 
@@ -236,28 +256,8 @@
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 177.0, 417.0, 42.0, 22.0 ],
-					"saved_object_attributes" : 					{
-						"attr_comment" : ""
-					}
-,
+					"patching_rect" : [ 112.0, 458.0, 42.0, 22.0 ],
 					"text" : "out~ 1"
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-11",
-					"maxclass" : "newobj",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "" ],
-					"patching_rect" : [ 447.0, 44.0, 28.0, 22.0 ],
-					"saved_object_attributes" : 					{
-						"attr_comment" : [ "ADSR", "list" ]
-					}
-,
-					"text" : "in 3"
 				}
 
 			}
@@ -349,7 +349,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 0,
 					"patching_rect" : [ 234.0, 46.0, 83.0, 34.0 ],
-					"text" : "Type of wave (0-3)"
+					"text" : "Type of wave (0-4)"
 				}
 
 			}
@@ -361,7 +361,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
 					"patching_rect" : [ 202.0, 251.0, 78.0, 22.0 ],
-					"text" : "selector~ 4 1"
+					"text" : "selector~ 4 0"
 				}
 
 			}
@@ -409,7 +409,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 2,
 					"outlettype" : [ "signal", "bang" ],
-					"patching_rect" : [ 317.0, 311.0, 34.0, 22.0 ],
+					"patching_rect" : [ 322.0, 309.0, 34.0, 22.0 ],
 					"text" : "line~"
 				}
 
@@ -421,7 +421,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
-					"patching_rect" : [ 177.0, 311.0, 34.0, 22.0 ],
+					"patching_rect" : [ 112.0, 352.0, 34.0, 22.0 ],
 					"text" : "*~ 0."
 				}
 
@@ -434,7 +434,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 50.0, 158.0, 90.0, 22.0 ],
-					"text" : "349.228231"
+					"text" : "261.625565"
 				}
 
 			}
@@ -451,19 +451,6 @@
 				}
 
 			}
-, 			{
-				"box" : 				{
-					"comment" : "ADSR Curve input",
-					"id" : "obj-33",
-					"index" : 0,
-					"maxclass" : "inlet",
-					"numinlets" : 0,
-					"numoutlets" : 1,
-					"outlettype" : [ "" ],
-					"patching_rect" : [ 398.0, 40.0, 30.0, 30.0 ]
-				}
-
-			}
  ],
 		"lines" : [ 			{
 				"patchline" : 				{
@@ -476,6 +463,13 @@
 				"patchline" : 				{
 					"destination" : [ "obj-2", 4 ],
 					"source" : [ "obj-10", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-41", 0 ],
+					"source" : [ "obj-11", 0 ]
 				}
 
 			}
@@ -566,6 +560,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-41", 0 ],
+					"midpoints" : [ 129.25, 114.0, 189.0, 114.0, 189.0, 30.0, 331.5, 30.0 ],
 					"source" : [ "obj-28", 1 ]
 				}
 

@@ -14,6 +14,91 @@
 		"gridsize" : [ 15.0, 15.0 ],
 		"boxes" : [ 			{
 				"box" : 				{
+					"bubble" : 1,
+					"bubbleside" : 3,
+					"fontname" : "Arial",
+					"fontsize" : 13.0,
+					"id" : "obj-28",
+					"linecount" : 2,
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 77.777783989906311, 267.901255965232849, 110.0, 40.0 ],
+					"text" : "Send random midi numbers"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontname" : "Arial",
+					"fontsize" : 13.0,
+					"id" : "obj-10",
+					"maxclass" : "newobj",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "int" ],
+					"patching_rect" : [ 190.123471975326538, 366.666695952415466, 54.0, 23.0 ],
+					"text" : "+ 48"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontname" : "Arial",
+					"fontsize" : 13.0,
+					"id" : "obj-12",
+					"maxclass" : "number",
+					"numinlets" : 1,
+					"numoutlets" : 2,
+					"outlettype" : [ "", "bang" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 190.123471975326538, 392.592623949050903, 62.0, 23.0 ],
+					"triscale" : 0.9
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-13",
+					"maxclass" : "toggle",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 190.123471975326538, 279.012367963790894, 24.0, 24.0 ]
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontname" : "Arial",
+					"fontsize" : 13.0,
+					"id" : "obj-14",
+					"maxclass" : "newobj",
+					"numinlets" : 3,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 190.123471975326538, 340.740767955780029, 106.0, 23.0 ],
+					"text" : "drunk 36 12"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontname" : "Arial",
+					"fontsize" : 13.0,
+					"id" : "obj-16",
+					"maxclass" : "newobj",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "bang" ],
+					"patching_rect" : [ 190.123471975326538, 311.111135959625244, 72.0, 23.0 ],
+					"text" : "metro 150"
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"fontname" : "Arial",
 					"fontsize" : 18.0,
 					"id" : "obj-185",
@@ -480,8 +565,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "bang" ],
-					"patching_rect" : [ 568.888916015625, 47.777780055999756, 135.0, 22.0 ],
-					"text" : "metro 300 @autostart 1"
+					"patching_rect" : [ 568.888916015625, 47.777780055999756, 141.0, 22.0 ],
+					"text" : "metro 1000 @autostart 1"
 				}
 
 			}
@@ -537,6 +622,13 @@
 			}
  ],
 		"lines" : [ 			{
+				"patchline" : 				{
+					"destination" : [ "obj-12", 0 ],
+					"source" : [ "obj-10", 0 ]
+				}
+
+			}
+, 			{
 				"patchline" : 				{
 					"destination" : [ "obj-52", 0 ],
 					"midpoints" : [ 1169.240248680114746, 1199.599339485168457, 1121.188301086425781, 1199.599339485168457 ],
@@ -595,6 +687,13 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-16", 0 ],
+					"source" : [ "obj-13", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-147", 0 ],
 					"source" : [ "obj-130", 0 ]
 				}
@@ -609,8 +708,22 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-10", 0 ],
+					"source" : [ "obj-14", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-149", 0 ],
 					"source" : [ "obj-147", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-14", 0 ],
+					"source" : [ "obj-16", 0 ]
 				}
 
 			}
@@ -841,13 +954,13 @@
 			}
  ],
 		"parameters" : 		{
-			"obj-29::obj-2" : [ "live.dial[1]", "live.dial", 0 ],
+			"obj-29::obj-2" : [ "live.dial[1]", "# of voices", 0 ],
 			"obj-29::obj-40" : [ "live.gain~", "live.gain~", 0 ],
 			"obj-30::obj-2" : [ "live.dial", "live.dial", 0 ],
 			"obj-30::obj-40" : [ "live.gain~[3]", "live.gain~", 0 ],
-			"obj-31::obj-2" : [ "live.dial[3]", "live.dial", 0 ],
+			"obj-31::obj-2" : [ "live.dial[3]", "# of voices", 0 ],
 			"obj-31::obj-40" : [ "live.gain~[4]", "live.gain~", 0 ],
-			"obj-32::obj-2" : [ "live.dial[2]", "live.dial", 0 ],
+			"obj-32::obj-2" : [ "live.dial[2]", "# of voices", 0 ],
 			"obj-32::obj-40" : [ "live.gain~[5]", "live.gain~", 0 ],
 			"parameterbanks" : 			{
 				"0" : 				{
@@ -860,10 +973,15 @@
 ,
 			"parameter_overrides" : 			{
 				"obj-29::obj-2" : 				{
-					"parameter_longname" : "live.dial[1]"
+					"parameter_initial" : 6,
+					"parameter_initial_enable" : 1,
+					"parameter_longname" : "live.dial[1]",
+					"parameter_shortname" : "# of voices"
 				}
 ,
 				"obj-29::obj-40" : 				{
+					"parameter_initial" : -20,
+					"parameter_initial_enable" : 1,
 					"parameter_longname" : "live.gain~"
 				}
 ,
