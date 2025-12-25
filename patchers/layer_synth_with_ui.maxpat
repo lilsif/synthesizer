@@ -106,7 +106,6 @@
 						"classnamespace" : "box",
 						"rect" : [ 803.0, 84.0, 699.0, 705.0 ],
 						"gridsize" : [ 15.0, 15.0 ],
-						"visible" : 1,
 						"boxes" : [ 							{
 								"box" : 								{
 									"id" : "obj-5",
@@ -270,8 +269,8 @@
 									"numinlets" : 2,
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
-									"patching_rect" : [ 31.0, 195.0, 53.0, 22.0 ],
-									"text" : "voices 4"
+									"patching_rect" : [ 31.0, 195.0, 59.0, 22.0 ],
+									"text" : "voices $1"
 								}
 
 							}
