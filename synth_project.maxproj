@@ -2,7 +2,7 @@
 	"name" : "synth_project",
 	"version" : 1,
 	"creationdate" : 3848643733,
-	"modificationdate" : 3849541677,
+	"modificationdate" : 3849550660,
 	"viewrect" : [ 800.0, 86.0, 300.0, 500.0 ],
 	"autoorganize" : 1,
 	"hideprojectwindow" : 0,
@@ -17,11 +17,6 @@
 			}
 ,
 			"poly_synth.maxpat" : 			{
-				"kind" : "patcher",
-				"local" : 1
-			}
-,
-			"detune_this_voice.maxpat" : 			{
 				"kind" : "patcher",
 				"local" : 1
 			}
