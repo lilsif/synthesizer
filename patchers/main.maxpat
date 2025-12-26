@@ -10,16 +10,32 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 134.0, 134.0, 1468.0, 713.0 ],
+		"rect" : [ 34.0, 77.0, 1468.0, 713.0 ],
 		"gridsize" : [ 15.0, 15.0 ],
 		"boxes" : [ 			{
+				"box" : 				{
+					"hidden" : 1,
+					"id" : "obj-11",
+					"linecount" : 4,
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 1115.384548902511597, 96.222226619720459, 150.0, 62.0 ],
+					"text" : "arpegiator, \nambient.\n\n(yamaha FS1R)"
+				}
+
+			}
+, 			{
 				"box" : 				{
 					"id" : "obj-40",
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 61.970000000000027, 124.0, 150.0, 20.0 ],
-					"text" : "off/on pc keyboard"
+					"patching_rect" : [ 61.764704704284668, 124.0, 247.794112920761108, 20.0 ],
+					"presentation" : 1,
+					"presentation_linecount" : 2,
+					"presentation_rect" : [ 569.0, 48.0, 153.0, 34.0 ],
+					"text" : "off/on pc keyboard LR, RR = change octaves"
 				}
 
 			}
@@ -109,7 +125,9 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 62.0, 146.0, 20.0, 20.0 ]
+					"patching_rect" : [ 62.0, 146.0, 20.0, 20.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 545.0, 48.0, 20.0, 20.0 ]
 				}
 
 			}
@@ -1423,7 +1441,7 @@
 					"outlettype" : [ "signal", "signal" ],
 					"patching_rect" : [ 1797.872529029846191, 448.936217308044434, 448.936217308044434, 723.404331207275391 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 719.149011611938477, 93.617031097412109, 674.468155860900879, 721.276671409606934 ],
+					"presentation_rect" : [ 435.416650056838989, 104.166662693023682, 395.83331823348999, 543.749979257583618 ],
 					"viewvisibility" : 1
 				}
 
@@ -1446,7 +1464,7 @@
 					"outlettype" : [ "signal", "signal" ],
 					"patching_rect" : [ 1206.383105278015137, 448.936217308044434, 444.68089771270752, 723.404331207275391 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 2076.595962524414062, 93.617031097412109, 674.468155860900879, 721.276671409606934 ],
+					"presentation_rect" : [ 1266.666618347167969, 104.166662693023682, 395.83331823348999, 543.749979257583618 ],
 					"viewvisibility" : 1
 				}
 
@@ -1469,7 +1487,7 @@
 					"outlettype" : [ "signal", "signal" ],
 					"patching_rect" : [ 636.170279502868652, 448.936217308044434, 451.063877105712891, 723.404331207275391 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 40.425536155700684, 93.617031097412109, 674.468155860900879, 721.276671409606934 ],
+					"presentation_rect" : [ 20.833332538604736, 104.166662693023682, 395.83331823348999, 543.749979257583618 ],
 					"viewvisibility" : 1
 				}
 
@@ -1492,7 +1510,7 @@
 					"outlettype" : [ "signal", "signal" ],
 					"patching_rect" : [ 42.553195953369141, 448.936217308044434, 451.063877105712891, 712.766032218933105 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1397.87248706817627, 93.617031097412109, 674.468155860900879, 721.276671409606934 ],
+					"presentation_rect" : [ 852.083300828933716, 104.166662693023682, 395.83331823348999, 543.749979257583618 ],
 					"viewvisibility" : 1
 				}
 
@@ -1507,7 +1525,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 568.888916015625, 8.888889312744141, 24.0, 24.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 568.888916015625, 8.888889312744141, 24.0, 24.0 ]
+					"presentation_rect" : [ 543.0, 15.0, 24.0, 24.0 ]
 				}
 
 			}
@@ -1532,7 +1550,7 @@
 					"outlettype" : [ "bang" ],
 					"patching_rect" : [ 568.888916015625, 47.777780055999756, 141.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 568.888916015625, 47.777780055999756, 141.0, 22.0 ],
+					"presentation_rect" : [ 569.0, 16.0, 141.0, 22.0 ],
 					"text" : "metro 1000 @autostart 1"
 				}
 
@@ -1552,12 +1570,12 @@
 , 			{
 				"box" : 				{
 					"id" : "obj-54",
-					"linecount" : 8,
+					"linecount" : 4,
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1115.384548902511597, 29.487177729606628, 150.0, 117.0 ],
-					"text" : "Plan:\n\noscs, \nadsr for every osc, arpegiator, \nambient.\n\n(yamaha FS1R)"
+					"patching_rect" : [ 1115.384548902511597, 29.487177729606628, 150.0, 62.0 ],
+					"text" : "Plan:\n\noscs, \nadsr for every osc, "
 				}
 
 			}
