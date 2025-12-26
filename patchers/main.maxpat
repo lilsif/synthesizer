@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 35.0, 84.0, 699.0, 705.0 ],
+		"rect" : [ 134.0, 134.0, 1468.0, 713.0 ],
 		"gridsize" : [ 15.0, 15.0 ],
 		"boxes" : [ 			{
 				"box" : 				{
@@ -1348,12 +1348,12 @@
 , 			{
 				"box" : 				{
 					"id" : "obj-3",
-					"linecount" : 2,
+					"linecount" : 4,
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1278.0, 164.102554321289062, 151.0, 34.0 ],
-					"text" : "Journal:\n- fixed ADSR direction"
+					"patching_rect" : [ 1278.0, 164.102554321289062, 151.0, 62.0 ],
+					"text" : "Journal:\n- fixed ADSR direction\n- fixed loss of voic number\n- unison reduction sqrt"
 				}
 
 			}
@@ -1809,10 +1809,10 @@
 			"obj-30::obj-2" : [ "live.dial", "live.dial", 0 ],
 			"obj-30::obj-40" : [ "live.gain~[3]", "live.gain~", 0 ],
 			"obj-31::obj-16" : [ "live.dial[5]", "detune", 0 ],
-			"obj-31::obj-2" : [ "live.dial[3]", "# of voices", 0 ],
+			"obj-31::obj-2" : [ "live.dial[3]", "live.dial", 0 ],
 			"obj-31::obj-40" : [ "live.gain~[4]", "live.gain~", 0 ],
 			"obj-32::obj-16" : [ "live.dial[6]", "detune", 0 ],
-			"obj-32::obj-2" : [ "live.dial[7]", "# of voices", 0 ],
+			"obj-32::obj-2" : [ "live.dial[7]", "live.dial", 0 ],
 			"obj-32::obj-40" : [ "live.gain~[5]", "live.gain~", 0 ],
 			"parameterbanks" : 			{
 				"0" : 				{
@@ -1826,6 +1826,7 @@
 			"parameter_overrides" : 			{
 				"obj-29::obj-16" : 				{
 					"parameter_invisible" : 0,
+					"parameter_longname" : "live.dial[4]",
 					"parameter_modmode" : 3,
 					"parameter_range" : [ 0.0, 10.0 ],
 					"parameter_steps" : 1000,
